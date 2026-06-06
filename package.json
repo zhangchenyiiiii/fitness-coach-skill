@@ -1,0 +1,15 @@
+{
+  "name": "fitness-coach-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "个人健身教练 Skill — 微信指令 + 本地打卡",
+  "type": "module",
+  "scripts": {
+    "健身": "node scripts/fitness-inbox.mjs",
+    "status": "node scripts/fitness-status.mjs",
+    "plan": "node scripts/fitness-plan.mjs",
+    "weekly": "node scripts/fitness-weekly.mjs",
+    "nudge:morning": "node scripts/fitness-nudge.mjs morning",
+    "nudge:evening": "node scripts/fitness-nudge.mjs evening"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+relay/outbox.json
+relay/inbox.json
+data/profile.json
+data/progress.json
+data/log/*.json
+!data/log/.gitkeep
