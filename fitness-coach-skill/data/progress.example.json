@@ -1,0 +1,10 @@
+{
+  "startDate": null,
+  "startWeightKg": null,
+  "currentWeightKg": null,
+  "streak": 0,
+  "lastActiveDate": null,
+  "workoutsThisWeek": 0,
+  "weekStart": null,
+  "checkins": []
+}

@@ -1,0 +1,46 @@
+{
+  "startDate": "2026-06-06",
+  "startWeightKg": 60,
+  "currentWeightKg": 60,
+  "streak": 0,
+  "lastActiveDate": "2026-06-06",
+  "workoutsThisWeek": 0,
+  "weekStart": "2026-06-02",
+  "checkins": [
+    {
+      "date": "2026-06-06",
+      "type": "meal",
+      "value": "午饭鸡胸肉一碗饭",
+      "note": "174kcal",
+      "at": "2026-06-06T14:27:12.603Z"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "meal",
+      "value": "午饭鸡胸肉一碗饭",
+      "note": "307kcal",
+      "at": "2026-06-06T14:27:23.553Z"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "meal",
+      "value": "午饭一掌鸡胸半碗饭",
+      "note": "133kcal",
+      "at": "2026-06-06T14:30:22.919Z"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "meal",
+      "value": "午饭一掌鸡胸半碗饭",
+      "note": "220kcal",
+      "at": "2026-06-06T14:30:29.471Z"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "meal",
+      "value": "午饭鸡胸肉一碗饭",
+      "note": "307kcal",
+      "at": "2026-06-06T19:26:43.599Z"
+    }
+  ]
+}

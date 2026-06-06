@@ -1,0 +1,17 @@
+{
+  "botName": "健身教练",
+  "prefix": "健身",
+  "wechat": {
+    "channel": "openclaw-weixin",
+    "to": "o9cq802E1_qdCAK7qKaKhDznobxY@im.wechat"
+  },
+  "rules": {
+    "outboundMustIncludePrefix": true,
+    "inboundMustIncludePrefix": true
+  },
+  "nudge": {
+    "morning": "0 8 * * *",
+    "evening": "0 20 * * *",
+    "weekly": "0 21 * * 0"
+  }
+}
